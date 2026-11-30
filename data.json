@@ -1,26 +1,17 @@
 {
-  "updated_at": "2026-11-30T21:01:35.921066+09:00",
-  "updated_at_display": "2026-11-30 21:01:35 KST",
+  "updated_at": "2026-12-01T06:46:43.197182+09:00",
+  "updated_at_display": "2026-12-01 06:46:43 KST",
   "script_version": "v9.0 - 2026-07-14 (자동 토큰갱신저장 + 실패알림)",
   "weather": {
     "location": "서울",
     "current": {
       "icon": "🌤️",
       "label": "대체로 맑음",
-      "temp": 11.8,
-      "humidity": 93,
-      "wind": 8.4
+      "temp": 7.0,
+      "humidity": 89,
+      "wind": 6.4
     },
     "daily": [
-      {
-        "date": "11/30",
-        "weekday": "월",
-        "icon": "⛅",
-        "label": "구름 조금",
-        "max": 14.0,
-        "min": 3.0,
-        "rain": 2
-      },
       {
         "date": "12/01",
         "weekday": "화",
@@ -37,16 +28,25 @@
         "label": "구름 조금",
         "max": 11.0,
         "min": 1.0,
-        "rain": 32
+        "rain": 52
       },
       {
         "date": "12/03",
         "weekday": "목",
         "icon": "🌦️",
         "label": "강한 이슬비",
-        "max": 12.0,
+        "max": 10.0,
         "min": 2.0,
-        "rain": 83
+        "rain": 90
+      },
+      {
+        "date": "12/04",
+        "weekday": "금",
+        "icon": "🌫️",
+        "label": "안개",
+        "max": 10.0,
+        "min": 0.0,
+        "rain": 0
       }
     ]
   },
@@ -55,20 +55,11 @@
     "current": {
       "icon": "🌤️",
       "label": "대체로 맑음",
-      "temp": 11.8,
-      "humidity": 93,
-      "wind": 8.4
+      "temp": 7.0,
+      "humidity": 89,
+      "wind": 6.4
     },
     "daily": [
-      {
-        "date": "11/30",
-        "weekday": "월",
-        "icon": "⛅",
-        "label": "구름 조금",
-        "max": 14.0,
-        "min": 3.0,
-        "rain": 2
-      },
       {
         "date": "12/01",
         "weekday": "화",
@@ -85,38 +76,38 @@
         "label": "구름 조금",
         "max": 11.0,
         "min": 1.0,
-        "rain": 32
+        "rain": 52
       },
       {
         "date": "12/03",
         "weekday": "목",
         "icon": "🌦️",
         "label": "강한 이슬비",
-        "max": 12.0,
+        "max": 10.0,
         "min": 2.0,
-        "rain": 83
+        "rain": 90
+      },
+      {
+        "date": "12/04",
+        "weekday": "금",
+        "icon": "🌫️",
+        "label": "안개",
+        "max": 10.0,
+        "min": 0.0,
+        "rain": 0
       }
     ]
   },
   "weather_bundang": {
     "location": "분당",
     "current": {
-      "icon": "🌤️",
-      "label": "대체로 맑음",
-      "temp": 11.0,
-      "humidity": 98,
-      "wind": 14.8
+      "icon": "☀️",
+      "label": "맑음",
+      "temp": 4.8,
+      "humidity": 97,
+      "wind": 8.7
     },
     "daily": [
-      {
-        "date": "11/30",
-        "weekday": "월",
-        "icon": "⛅",
-        "label": "구름 조금",
-        "max": 14.0,
-        "min": 1.0,
-        "rain": 8
-      },
       {
         "date": "12/01",
         "weekday": "화",
@@ -124,7 +115,7 @@
         "label": "대체로 맑음",
         "max": 11.0,
         "min": -0.0,
-        "rain": 2
+        "rain": 0
       },
       {
         "date": "12/02",
@@ -133,16 +124,25 @@
         "label": "구름 조금",
         "max": 12.0,
         "min": -0.0,
-        "rain": 37
+        "rain": 52
       },
       {
         "date": "12/03",
         "weekday": "목",
         "icon": "🌧️",
         "label": "약한 비",
-        "max": 12.0,
+        "max": 11.0,
         "min": 2.0,
-        "rain": 92
+        "rain": 90
+      },
+      {
+        "date": "12/04",
+        "weekday": "금",
+        "icon": "☁️",
+        "label": "흐림",
+        "max": 10.0,
+        "min": 1.0,
+        "rain": 2
       }
     ]
   },
@@ -161,18 +161,18 @@
   "global_indices": [
     {
       "name": "다우존스",
-      "value": "50,774.94",
-      "change": "▲1.18%"
+      "value": "50,823.73",
+      "change": "▲0.10%"
     },
     {
       "name": "나스닥",
-      "value": "24,129.50",
-      "change": "▲2.31%"
+      "value": "24,479.21",
+      "change": "▲1.45%"
     },
     {
       "name": "S&P 500",
-      "value": "7,297.49",
-      "change": "▲1.60%"
+      "value": "7,344.73",
+      "change": "▲0.65%"
     }
   ],
   "movers": {
