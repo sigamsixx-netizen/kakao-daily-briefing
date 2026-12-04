@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T20:58:06.224733+09:00",
-  "updated_at_display": "2026-12-04 20:58:06 KST",
+  "updated_at": "2026-12-04T21:00:56.266876+09:00",
+  "updated_at_display": "2026-12-04 21:00:56 KST",
   "script_version": "v9.0 - 2026-07-14 (자동 토큰갱신저장 + 실패알림)",
   "weather": {
     "location": "서울",
@@ -9,7 +9,7 @@
       "label": "맑음",
       "temp": 5.1,
       "humidity": 88,
-      "wind": 2.4
+      "wind": 1.9
     },
     "daily": [
       {
@@ -57,7 +57,7 @@
       "label": "맑음",
       "temp": 5.1,
       "humidity": 88,
-      "wind": 2.4
+      "wind": 1.9
     },
     "daily": [
       {
@@ -105,7 +105,7 @@
       "label": "맑음",
       "temp": 3.6,
       "humidity": 92,
-      "wind": 6.3
+      "wind": 5.9
     },
     "daily": [
       {
