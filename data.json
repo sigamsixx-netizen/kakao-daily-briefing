@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-19T18:00:50.879936+09:00",
-  "updated_at_display": "2026-12-19 18:00:50 KST",
+  "updated_at": "2026-12-19T18:44:22.521532+09:00",
+  "updated_at_display": "2026-12-19 18:44:22 KST",
   "script_version": "v9.0 - 2026-07-14 (자동 토큰갱신저장 + 실패알림)",
   "weather": {
     "location": "서울",
     "current": {
       "icon": "⛅",
       "label": "구름 조금",
-      "temp": -0.8,
-      "humidity": 25,
-      "wind": 8.7
+      "temp": -1.2,
+      "humidity": 26,
+      "wind": 8.4
     },
     "daily": [
       {
@@ -55,9 +55,9 @@
     "current": {
       "icon": "⛅",
       "label": "구름 조금",
-      "temp": -0.8,
-      "humidity": 25,
-      "wind": 8.7
+      "temp": -1.2,
+      "humidity": 26,
+      "wind": 8.4
     },
     "daily": [
       {
@@ -103,9 +103,9 @@
     "current": {
       "icon": "⛅",
       "label": "구름 조금",
-      "temp": -1.8,
-      "humidity": 47,
-      "wind": 11.4
+      "temp": -2.3,
+      "humidity": 49,
+      "wind": 10.0
     },
     "daily": [
       {
@@ -161,7 +161,7 @@
   "global_indices": [
     {
       "name": "다우존스",
-      "value": "49,574.60",
+      "value": "49,574.63",
       "change": "▲1.23%"
     },
     {
