@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-28T12:49:37.926012+09:00",
-  "updated_at_display": "2026-12-28 12:49:37 KST",
+  "updated_at": "2026-12-28T13:00:57.796492+09:00",
+  "updated_at_display": "2026-12-28 13:00:57 KST",
   "script_version": "v9.0 - 2026-07-14 (자동 토큰갱신저장 + 실패알림)",
   "weather": {
     "location": "서울",
     "current": {
       "icon": "☀️",
       "label": "맑음",
-      "temp": 1.7,
-      "humidity": 35,
-      "wind": 4.4
+      "temp": 2.0,
+      "humidity": 36,
+      "wind": 5.1
     },
     "daily": [
       {
@@ -55,9 +55,9 @@
     "current": {
       "icon": "☀️",
       "label": "맑음",
-      "temp": 1.7,
-      "humidity": 35,
-      "wind": 4.4
+      "temp": 2.0,
+      "humidity": 36,
+      "wind": 5.1
     },
     "daily": [
       {
@@ -103,9 +103,9 @@
     "current": {
       "icon": "🌤️",
       "label": "대체로 맑음",
-      "temp": 1.7,
+      "temp": 2.1,
       "humidity": 51,
-      "wind": 6.2
+      "wind": 7.4
     },
     "daily": [
       {
@@ -149,13 +149,13 @@
   "indices": [
     {
       "name": "코스피",
-      "value": "5,194.35",
-      "change": "▼0.99%"
+      "value": "5,189.02",
+      "change": "▼1.09%"
     },
     {
       "name": "코스닥",
-      "value": "741.71",
-      "change": "▲0.61%"
+      "value": "741.65",
+      "change": "▲0.60%"
     }
   ],
   "global_indices": [
